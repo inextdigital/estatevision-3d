@@ -34,3 +34,11 @@ Open http://localhost:8000. For GitHub Pages, upload the files to a repository r
 - All six projects, prices, locations, statuses and testimonials are fictional demonstration content. Photographs are illustrative stock images and do not represent the named projects.
 - Three.js, Google Fonts and Unsplash photos require an internet connection. The page remains navigable if 3D cannot load.
 - Test on mobile devices and audit performance, accessibility, privacy and applicable Indian real-estate regulations before production.
+
+## Cinematic redesign (v2)
+- Added an original luxury editorial homepage inspired by broad high-end real-estate design conventions, not a reproduction of Emaar's copyrighted site.
+- Hero includes manual image controls, architectural 3D overlay and reduced-motion support.
+- Discovery form routes visitors to sample listings with type/location query parameters.
+- Added lifestyle editorial and architectural experience sections.
+- All external imagery is illustrative and must be licensed/approved before commercial use.
+- For GitHub Pages, upload the **contents** of this directory, not the parent folder.
